@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+build/
+.system_generated/
+
+# Environment files (contains secret credentials and API keys!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS & system files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor settings
+.vscode/
+.idea/
+.gemini/
+*.suo
+*.sw?
